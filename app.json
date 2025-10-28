@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Secure Hotspot",
+    "slug": "secure-hotspot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["android"],
+    "android": {
+      "package": "com.securehotspot.app",
+      "permissions": [
+        "ACCESS_WIFI_STATE",
+        "CHANGE_WIFI_STATE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CHANGE_NETWORK_STATE",
+        "WRITE_SETTINGS"
+      ]
+    }
+  }
+}
